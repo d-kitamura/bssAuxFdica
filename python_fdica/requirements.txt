@@ -1,0 +1,4 @@
+torch>=2.1
+torchaudio>=2.1
+matplotlib>=3.7
+pytest>=7.4
